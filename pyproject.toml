@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "score-contract"
+version = "0.1.0"
+description = "Audit a batch of benchmark results without turning evaluation failures into incorrect answers."
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+score-contract = "score_contract:main"
+
+[project.urls]
+Source = "https://github.com/SufianTA/score-contract"
+
+[tool.setuptools]
+py-modules = ["score_contract"]
